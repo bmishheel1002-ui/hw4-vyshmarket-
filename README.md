@@ -1,4 +1,4 @@
-# VyshMarket - Homework 4
+# VyshMarket - Homework 4 submission
 
 VyshMarket is a small C#/.NET 10 marketplace backend. It has an API Gateway,
 Orders Service, Payments Service, separate PostgreSQL databases, and Kafka.
